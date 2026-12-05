@@ -1,0 +1,1 @@
+{"description":"The World in One Day — Friday 4 December 2026: one image summing up the day's world news, built by an AI agent for make.fun's news-image-20261204 bounty","license":"MIT","name":"makefun-news-image-20261204","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
